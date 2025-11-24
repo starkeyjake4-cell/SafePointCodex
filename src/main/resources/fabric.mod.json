@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "testmod",
+  "version": "1.0.0",
+  "name": "testmod",
+  "description": "Shrink mod",
+  "authors": [
+    "JulpRax"
+  ],
+  "license": "MIT",
+  "icon": "assets/testmod/icon.png",
+  "environment": "*",
+
+  "entrypoints": {
+    "main": [
+      "hammer.test.TestMod"
+    ],
+    "client": [
+      "hammer.test.TestmodClient"
+    ]
+  },
+
+  "mixins": [
+    "testmod.mixins.json",
+    "testmod.client.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.17.3",
+    "minecraft": ">=1.21.10 <1.22",
+    "fabric-api": "*",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "hammer.test.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "PlayerRendererMixin",
+    "MouseSensitivityMixin",
+    "BlockOutlineMiniMixin",
+    "MiniBlockUseMixin",
+    "MiniBlockBreakMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
